@@ -1,4 +1,4 @@
-package com.ajayps.pkg.knowledge_graph_api.config;
+package com.ajayps.pkg.knowledge_graph_api.common.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

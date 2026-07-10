@@ -1,4 +1,4 @@
-package com.ajayps.pkg.knowledge_graph_api.controller;
+package com.ajayps.pkg.knowledge_graph_api.node.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

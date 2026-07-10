@@ -1,4 +1,4 @@
-package com.ajayps.pkg.knowledge_graph_api.entity;
+package com.ajayps.pkg.knowledge_graph_api.node.entity;
 
 import lombok.*;
 import org.springframework.data.neo4j.core.schema.*;
@@ -37,5 +37,5 @@ public class KnowledgeNode {
 
     @Property("updatedAt")
     private LocalDateTime updatedAt;
-    
+
 }

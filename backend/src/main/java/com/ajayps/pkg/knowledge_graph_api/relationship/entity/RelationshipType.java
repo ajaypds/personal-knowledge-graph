@@ -1,4 +1,4 @@
-package com.ajayps.pkg.knowledge_graph_api.entity;
+package com.ajayps.pkg.knowledge_graph_api.relationship.entity;
 
 public enum RelationshipType {
 

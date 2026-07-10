@@ -1,4 +1,4 @@
-package com.ajayps.pkg.knowledge_graph_api.exception;
+package com.ajayps.pkg.knowledge_graph_api.node.exception;
 
 public class NodeNotFoundException extends RuntimeException{
 
