@@ -4,14 +4,14 @@ public enum RelationshipType {
 
     RELATED_TO,
     USES,
-    PART_OF,
-    BELONGS_TO,
-    CREATED_BY,
-    REFERENCES,
     DEPENDS_ON,
+    BELONGS_TO,
+    REFERENCES,
+    CREATED_BY,
+    PART_OF,
+    SIMILAR_TO,
+    LEARNS_FROM,
     IMPLEMENTS,
     INSPIRED_BY,
-    CHILD_OF,
-    PARENT_OF
 
 }
