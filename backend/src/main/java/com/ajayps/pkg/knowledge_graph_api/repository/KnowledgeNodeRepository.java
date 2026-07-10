@@ -1,6 +1,6 @@
 package com.ajayps.pkg.knowledge_graph_api.repository;
 
-import com.ajayps.pkg.knowledge_graph_api.entity.base.KnowledgeNode;
+import com.ajayps.pkg.knowledge_graph_api.entity.KnowledgeNode;
 import org.springframework.data.neo4j.repository.Neo4jRepository;
 import org.springframework.stereotype.Repository;
 
