@@ -13,11 +13,13 @@ public class KnowledgeRelationship {
 
     private RelationshipType relationType;
 
-    private Integer weight;
-
     private String description;
 
+    private Integer strength;
+
     private LocalDateTime createdAt;
+
+    private LocalDateTime updatedAt;
 
     @TargetNode
     private KnowledgeNode target;
