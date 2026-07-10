@@ -1,28 +1,41 @@
 package com.ajayps.pkg.knowledge_graph_api.entity;
 
-import org.springframework.data.neo4j.core.schema.GeneratedValue;
-import org.springframework.data.neo4j.core.schema.Id;
-import org.springframework.data.neo4j.core.schema.Node;
-import org.springframework.data.neo4j.core.schema.Relationship;
+import lombok.*;
+import org.springframework.data.neo4j.core.schema.*;
 
 import java.time.LocalDateTime;
 import java.util.*;
 
+@Getter
+@Setter
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
 @Node("KnowledgeNode")
 public class KnowledgeNode {
 
     @Id
     @GeneratedValue(GeneratedValue.UUIDGenerator.class)
     private UUID id;
+
+    @Property("title")
     private String title;
+
+    @Property("description")
     private String description;
-    private Set<String> labels;
-    private Map<String,String> metadata;
+
+    @Property("labels")
+    @Builder.Default
+    private Set<String> labels = new HashSet<>();
+
+    @Property("properties")
+    @Builder.Default
+    private Map<String,String> properties = new HashMap<>();
+
+    @Property("createdAt")
     private LocalDateTime createdAt;
+
+    @Property("updatedAt")
     private LocalDateTime updatedAt;
-    private List<KnowledgeRelationship> outgoingRelationships;
-
-    @Relationship(type = "CONNECTED_TO")
-    private List<KnowledgeRelationship> relationships = new ArrayList<>();
-
+    
 }
